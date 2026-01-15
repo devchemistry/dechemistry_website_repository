@@ -1,0 +1,5 @@
+1. integrate the form backend with email SMTP
+2. final Polish the website content. and Add meta tags, trackings, SEO and LLM optimisation.
+3. Embedd google map in contact page.
+4. Connect the live website to the to the MySQL database.
+5. Work on the SSL Certificate!
